@@ -1,0 +1,5 @@
+# IMD PICKS · Statistics specialist
+
+[Read the 14 pregame forecasts](specialist-stats.md) for Dec 16 and Dec 20, 2026 UTC. The report asks which full-game outcomes have support from opponent-adjusted form, venue, rest and availability before checking prices.
+
+Each card links dated evidence and compares two scenarios. The Agent section explains the model, checks and gaps. All lines are hypothetical. Prices and operator rules remain unverified, so every verdict is NO BET. The report is a static snapshot and reads offline. Source links require internet access.
